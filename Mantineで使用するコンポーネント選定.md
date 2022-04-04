@@ -33,7 +33,7 @@ Name|Type|Description|
 size|number | "xs"  "sm" "md" "lg" "xl"|Predefined container max-width or number for max-width in px
 sizes|Record<MantineSize, number>|Container sizes
 
-```
+```tsx
 <Container
   className="your-class-name"
   style={{ marginTop: 10 }}
