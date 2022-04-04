@@ -32,3 +32,16 @@ Name|Type|Description|
 |fluid|boolean|If fluid is set to true, size prop is ignored and Container always take 100% of width
 size|number | "xs"  "sm" "md" "lg" "xl"|Predefined container max-width or number for max-width in px
 sizes|Record<MantineSize, number>|Container sizes
+
+```
+<Container
+  className="your-class-name"
+  style={{ marginTop: 10 }}
+  sx={(theme) => ({
+    backgroundColor: theme.colors.gray[0],
+    '&:hover': {
+      backgroundColor: theme.colors.gray[1],
+    },
+  })}
+/>
+```
